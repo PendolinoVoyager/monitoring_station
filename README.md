@@ -1,0 +1,1 @@
+Simple project including an LCD screen and basic sensors
